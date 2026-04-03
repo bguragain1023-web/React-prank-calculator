@@ -136,7 +136,7 @@ body {
 }
 
 .prank {
-  background: red;
+  background: rgb(0, 26, 255);
   color: white;
   animation: shake 0.5s;
 }
